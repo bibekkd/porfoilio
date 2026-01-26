@@ -8,8 +8,8 @@ import DiligenAI from "@/public/diligence_ai.png"
 const ExperienceData = [
     {
         index: 0,
-        title: 'Full Stack Developer',
-        description: 'Full Stack Developer at Diligence AI, worked in fully functional production level web application',
+        title: 'Frontend Developer',
+        description: 'Frontend Developer at Diligence AI, worked in figma design to pixel perfect Web UI',
         image: DiligenAI,
         instituteLink: 'https://diligenceai.dev/',
         starting: 'August 2025',
@@ -22,7 +22,7 @@ const ExperienceData = [
         image: BioPassImage,
         instituteLink: 'https://biopass.fit/',
         starting: 'October 2025',
-        ending: 'Present'
+        ending: 'November 2025'
     },
     {
         index: 2,

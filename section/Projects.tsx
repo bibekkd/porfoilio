@@ -9,6 +9,13 @@ const ProjectData = [
     techStack: ["Next.js", "React", "Tailwind CSS", "shadcn/ui", "Magic UI"]
   },
   {
+    title: "Loan Enquiry App",
+    description: "A Loan Enquiry App built with Next.js and Tailwind CSS.",
+    liveLink: "https://clickpe-frontend-assignment-z55q.vercel.app/",
+    sourceLink: "https://github.com/bibekkd/clickpe-fullstack-assignment",
+    techStack: ["React", "Next.js", "TypeScript", "shadcn/ui", "Tailwind CSS", "PostgreSQL (Supabase)", "Zod", "Google Gemini API",]
+  },
+  {
     title: "Interview Preparation App",
     description: "A AI interview agents helps you prepare real-time interview using Vapi voice AI agent funcationality.",
     liveLink: "https://interview-prep-project.vercel.app",
