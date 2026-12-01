@@ -1,5 +1,6 @@
 import EduCard from '@/components/EduCard'
 import React from 'react'
+import FeatherFlow from '@/public/featherflow.png'
 import WorkImage from '@/public/work.png'
 import BioPassImage from '@/public/biopass_logo.png'
 import BuildMVPImage from '@/public/logo.png'
@@ -8,6 +9,15 @@ import DiligenAI from "@/public/diligence_ai.png"
 const ExperienceData = [
     {
         index: 0,
+        title: 'Full Stack Developer',
+        description: 'Full Stack Developer at FeatherFlow, building modular features, developing APIs, integrating GCP services.',
+        image: FeatherFlow,
+        instituteLink: 'https://featherflow.com/',
+        starting: 'October 2026',
+        ending: 'Novembor 2026'
+    },
+    {
+        index: 1,
         title: 'Frontend Developer',
         description: 'Frontend Developer at Diligence AI, worked in figma design to pixel perfect Web UI',
         image: DiligenAI,
